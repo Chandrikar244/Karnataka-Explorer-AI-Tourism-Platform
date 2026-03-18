@@ -1,0 +1,1 @@
+# Karnataka-Explorer-AI-Tourism-Platform
